@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="nexGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="55%" stop-color="#00A3FF"/>
+      <stop offset="100%" stop-color="#00FF87"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="4" y="4" width="112" height="112" rx="26" fill="#071022" stroke="url(#nexGrad)" stroke-width="2.5"/>
+  <path d="M29 88 L29 32 L45 32 L75 72 L75 32 L91 32 L91 88 L75 88 L45 48 L45 88 Z" fill="url(#nexGrad)" filter="url(#glow)"/>
+  <circle cx="91" cy="24" r="5" fill="#00FF87" filter="url(#glow)"/>
+  <line x1="22" y1="98" x2="98" y2="98" stroke="url(#nexGrad)" stroke-width="2" stroke-opacity="0.55"/>
+</svg>

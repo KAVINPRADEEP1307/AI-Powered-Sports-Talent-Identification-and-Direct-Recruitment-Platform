@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060D1E"/>
+      <stop offset="50%" stop-color="#0A1935"/>
+      <stop offset="100%" stop-color="#04121E"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="100%" stop-color="#00FF87"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="25%" cy="30%" r="40%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="78%" cy="68%" r="45%">
+      <stop offset="0%" stop-color="#00FF87" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#00FF87" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="420" rx="22" fill="url(#bg)"/>
+  <rect width="800" height="420" rx="22" fill="url(#orb1)"/>
+  <rect width="800" height="420" rx="22" fill="url(#orb2)"/>
+  <g stroke="#1E3A5F" stroke-width="1" opacity="0.45">
+    <line x1="0" y1="84" x2="800" y2="84"/>
+    <line x1="0" y1="168" x2="800" y2="168"/>
+    <line x1="0" y1="252" x2="800" y2="252"/>
+    <line x1="0" y1="336" x2="800" y2="336"/>
+    <line x1="160" y1="0" x2="160" y2="420"/>
+    <line x1="320" y1="0" x2="320" y2="420"/>
+    <line x1="480" y1="0" x2="480" y2="420"/>
+    <line x1="640" y1="0" x2="640" y2="420"/>
+  </g>
+  <!-- Telemetry wave -->
+  <path d="M20 340 Q120 260 220 300 T420 240 T620 190 T780 120" fill="none" stroke="url(#neon)" stroke-width="3" opacity="0.7"/>
+  <path d="M20 365 Q140 310 260 330 T500 280 T780 210" fill="none" stroke="#00D4FF" stroke-width="1.5" stroke-dasharray="8 6" opacity="0.45"/>
+  <!-- Abstract Athlete Pose Skeleton -->
+  <g transform="translate(335, 58)">
+    <circle cx="95" cy="36" r="18" fill="none" stroke="#00D4FF" stroke-width="3.5"/>
+    <line x1="95" y1="54" x2="72" y2="132" stroke="#00FF87" stroke-width="4" stroke-linecap="round"/>
+    <line x1="88" y1="74" x2="148" y2="62" stroke="#00D4FF" stroke-width="4" stroke-linecap="round"/>
+    <line x1="148" y1="62" x2="180" y2="34" stroke="#00D4FF" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="88" y1="74" x2="32" y2="96" stroke="#00D4FF" stroke-width="4" stroke-linecap="round"/>
+    <line x1="32" y1="96" x2="10" y2="132" stroke="#00D4FF" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="72" y1="132" x2="132" y2="168" stroke="#00FF87" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="132" y1="168" x2="118" y2="232" stroke="#00FF87" stroke-width="4" stroke-linecap="round"/>
+    <line x1="118" y1="232" x2="152" y2="246" stroke="#00FF87" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="72" y1="132" x2="22" y2="196" stroke="#00D4FF" stroke-width="4.5" stroke-linecap="round"/>
+    <line x1="22" y1="196" x2="-22" y2="254" stroke="#00D4FF" stroke-width="4" stroke-linecap="round"/>
+    <!-- Keypoints -->
+    <g fill="#FFFFFF" stroke="#00FF87" stroke-width="2">
+      <circle cx="88" cy="74" r="5"/>
+      <circle cx="148" cy="62" r="4.5"/>
+      <circle cx="32" cy="96" r="4.5"/>
+      <circle cx="72" cy="132" r="5.5"/>
+      <circle cx="132" cy="168" r="5"/>
+      <circle cx="22" cy="196" r="5"/>
+      <circle cx="118" cy="232" r="4.5"/>
+    </g>
+    <!-- Angle arc -->
+    <path d="M112 156 A24 24 0 0 1 130 190" fill="none" stroke="#FFB800" stroke-width="2"/>
+    <text x="142" y="160" fill="#FFB800" font-family="monospace" font-size="13">118°</text>
+    <text x="-4" y="190" fill="#00D4FF" font-family="monospace" font-size="12">142°</text>
+  </g>
+  <!-- Corner HUD accents -->
+  <rect x="26" y="24" width="130" height="28" rx="6" fill="#081C36" stroke="#00D4FF" stroke-opacity="0.5"/>
+  <circle cx="42" cy="38" r="4.5" fill="#00FF87"/>
+  <text x="54" y="42" fill="#E2E8F0" font-family="sans-serif" font-size="11" font-weight="600">POSE AI LIVE</text>
+  <rect x="618" y="366" width="156" height="30" rx="6" fill="#081C36" stroke="#00FF87" stroke-opacity="0.5"/>
+  <text x="634" y="385" fill="#00FF87" font-family="monospace" font-size="11" font-weight="700">33 LANDMARKS • 30FPS</text>
+</svg>
