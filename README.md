@@ -1,101 +1,158 @@
-# NEXATHLETE AI
-**AI-Powered Sports Talent Assessment & Routing Platform**
+# 🏅 NEXATHLETE AI
+### Discover Talent. Measure Performance. Connect Opportunities.
 
-A full-stack Python & Streamlit web application connecting **Students (Athletes)**, **Coaches**, and **Recruiters** through SQLite persistence, role-based authentication, interactive Plotly analytics, and OpenCV + MediaPipe biomechanical pose assessment.
+**An AI-Powered Sports Talent Assessment & Direct Recruitment Platform**
 
----
+🌐 **Live Demo:** [Add Your Streamlit Deployment URL Here]
 
-## Features
-
-- **Unified Role-Based Authentication**: Dark sports-themed login portal with Show/Hide password, role verification, Create Account registration, Forgot Password recovery via hashed security Q&A, and PBKDF2-HMAC-SHA256 salted password hashing stored in SQLite.
-- **Student Dashboard**: Personal athlete hub with profile completion tracking, AI/demo assessment lab, progress trajectory charts, sport benchmark radar, biomechanical joint angle inspection, coach feedback feed, recruitment opportunity responses, and CSV report export.
-- **Coach Command Center**: Squad readiness overview, pending assessment review/approval queue, searchable multi-filter athlete roster, live/upload/demo assessment capture for any athlete, side-by-side comparison radar, direct feedback studio, training plan builder, and CSV reporting.
-- **Recruiter Scouting Terminal**: Talent pool analytics, recruitment funnel, multi-criteria discovery filters (sport, age, location, performance score, eligibility), complete athlete dossiers, shortlist management with priorities/tags/notes, invitation dispatch & response tracking, and CSV exports.
-- **AI Sports Assessment (`OpenCV + MediaPipe`)**:
-  - Live webcam snapshot pose capture (`st.camera_input`)
-  - Uploaded photo & video analysis (`.jpg`, `.png`, `.mp4`, `.mov`, `.avi`) with skeleton overlay, joint angle trajectories, and approximate jump/motion metrics
-  - Clearly labeled **Demo Simulation Mode** when camera hardware or MediaPipe Pose Solutions is unavailable
+📂 **GitHub Repository:** [NEXATHLETE AI](https://github.com/KAVINPRADEEP1307/AI-Powered-Sports-Talent-Identification-and-Direct-Recruitment-Platform)
 
 ---
 
-## Project Structure
+## 🚀 About the Project
 
-```text
-NEXATHLETE_AI/
-├── app.py
-├── requirements.txt
-├── README.md
-├── .streamlit/config.toml
-├── database/
-│   ├── db.py
-│   └── models.py
-├── auth/
-│   ├── login.py
-│   ├── register.py
-│   └── security.py
-├── dashboards/
-│   ├── student_dashboard.py
-│   ├── coach_dashboard.py
-│   └── recruiter_dashboard.py
-├── modules/
-│   ├── assessment.py
-│   ├── pose_detection.py
-│   ├── performance.py
-│   └── recruitment.py
-├── components/
-│   ├── sidebar.py
-│   ├── cards.py
-│   └── charts.py
-├── pages/
-│   ├── profile.py
-│   ├── settings.py
-│   └── reports.py
-├── assets/
-│   ├── images/
-│   ├── logo/
-│   └── uploads/
-└── data/
-    └── sample_data.py
-```
+NEXATHLETE AI is an intelligent sports technology platform designed to bridge the gap between emerging athletes, professional coaches, and sports recruiters.
 
----
+The platform transforms traditional sports talent identification into a digital, data-driven process using performance analytics, biomechanical pose assessment, and role-based management.
 
-## Installation & Run
+Our mission is to make sports talent discovery more accessible, transparent, and efficient — helping talented athletes get noticed regardless of their background or location.
 
-```powershell
-cd C:\Users\kavin\.gemini\antigravity\scratch\NEXATHLETE_AI
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-streamlit run app.py
-```
+## ✨ Key Features
 
-> **Note on MediaPipe**: If you install `mediapipe>=0.10.30` where `mp.solutions.pose` is deprecated, NEXATHLETE AI automatically detects the runtime and switches to its clearly labeled OpenCV fallback / Demo Simulation mode. For full 33-landmark `mp.solutions.pose` skeleton rendering, install `mediapipe==0.10.21`.
+### 🔐 1. Smart Authentication
+- Unified login system for Students, Coaches, and Recruiters.
+- Secure password hashing using PBKDF2-HMAC-SHA256.
+- Account registration and password recovery.
+- Role-based access control.
 
----
+### 🏃 2. Athlete Dashboard
+- Personalized athlete profile and completion tracking.
+- Sports performance assessment and analytics.
+- Progress tracking with interactive charts.
+- Biomechanical joint-angle visualization.
+- Coach feedback and recruitment opportunities.
+- Downloadable performance reports.
 
-## Demo Login Accounts
+### 🎯 3. Coach Command Center
+- Athlete squad management.
+- Assessment review and approval.
+- Searchable athlete performance records.
+- Training recommendations and feedback.
+- Athlete comparison and performance analytics.
+- Training plan creation and report exports.
 
-All demo credentials are stored **hashed** in SQLite (`database/nexathlete.db`) and authenticated directly against the database:
+### 🔍 4. Recruiter Scouting Terminal
+- Centralized athlete talent pool.
+- Advanced athlete discovery filters.
+- Performance-based talent identification.
+- Athlete profile and assessment reports.
+- Shortlisting with priority and notes.
+- Recruitment invitations and response tracking.
 
-| Role | Username | Password |
+### 🤖 5. AI Sports Assessment
+- Webcam-based pose capture.
+- Image and video-based assessment.
+- OpenCV image processing.
+- MediaPipe pose landmark detection.
+- Skeleton overlay and joint-angle analysis.
+- Approximate movement and jump metrics.
+- Demo Simulation Mode when full pose detection is unavailable.
+
+## 🛠️ Technology Stack
+
+| Component | Technologies |
+|---|---|
+| Frontend | Streamlit |
+| Backend | Python |
+| Database | SQLite |
+| Computer Vision | OpenCV |
+| Pose Estimation | MediaPipe |
+| Data Visualization | Plotly |
+| Security | PBKDF2-HMAC-SHA256 |
+| Data Export | CSV |
+
+## 🏗️ System Architecture
+
+The platform is organized into independent modules:
+
+- **Authentication Layer:** Secure login and role verification.
+- **Application Layer:** Separate dashboards for each user role.
+- **Assessment Layer:** Sports performance and pose analysis.
+- **Analytics Layer:** Interactive charts and performance insights.
+- **Database Layer:** SQLite-based data persistence.
+- **Recruitment Layer:** Athlete discovery and recruitment workflow.
+
+## 👤 Demo Login Credentials
+
+| User Role | Username | Password |
 |---|---|---|
-| **Student** | `student1` | `Student@123` |
-| **Coach** | `coach1` | `Coach@123` |
-| **Recruiter** | `recruiter1` | `Recruiter@123` |
+| Student | student1 | Student@123 |
+| Coach | coach1 | Coach@123 |
+| Recruiter | recruiter1 | Recruiter@123 |
 
-*Forgot Password demo recovery answers*: `student1` → `Chinnaswamy`, `coach1` → `Bengaluru`, `recruiter1` → `National Public School`.
+*These are demonstration credentials for testing the application.*
+
+## ⚙️ Installation & Execution
+
+**Step 1: Clone the repository**
+
+```bash
+git clone https://github.com/KAVINPRADEEP1307/AI-Powered-Sports-Talent-Identification-and-Direct-Recruitment-Platform.git
+```
+
+**Step 2: Enter the project folder**
+
+```bash
+cd AI-Powered-Sports-Talent-Identification-and-Direct-Recruitment-Platform
+```
+
+**Step 3: Install dependencies**
+
+```bash
+pip install -r requirements.txt
+```
+
+**Step 4: Run the application**
+
+```bash
+python -m streamlit run app.py
+```
+
+## 🗄️ Database Design
+
+The application uses SQLite with the following tables:
+
+1. users
+2. student_profiles
+3. coach_profiles
+4. recruiter_profiles
+5. sports_assessments
+6. performance_results
+7. coach_feedback
+8. recruitment_requests
+9. shortlisted_athletes
+
+## 🌍 Deployment
+
+NEXATHLETE AI is designed to be deployed using **Streamlit Community Cloud**.
+
+**Live Application:** [https://7smgexvug8warzzmekf2ua.streamlit.app/]
+
+## 🔮 Future Enhancements
+
+- Advanced AI-based sports talent scoring.
+- More accurate real-time biomechanical analysis.
+- Mobile application integration.
+- Cloud-based database and athlete records.
+- Geographical talent discovery and scouting.
+- Direct connections with sports academies and institutions.
+
+## 🎯 Project Vision
+
+**Every talented athlete deserves an opportunity to be discovered.**
+
+NEXATHLETE AI aims to connect sports talent with the right opportunities through technology, performance intelligence, and digital recruitment.
 
 ---
 
-## SQLite Tables
-
-1. `users`
-2. `student_profiles`
-3. `coach_profiles`
-4. `recruiter_profiles`
-5. `sports_assessments`
-6. `performance_results`
-7. `coach_feedback`
-8. `recruitment_requests`
-9. `shortlisted_athletes`
+**Built with ❤️ using Python, Streamlit, OpenCV, MediaPipe & SQLite.**
